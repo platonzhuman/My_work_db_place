@@ -1,0 +1,701 @@
+{
+  "generated_at": "2026-11-26",
+  "root": "Documents/Learning",
+  "sources_dir": "~/Downloads",
+  "notes": [
+    {
+      "text": "ai/lecture-01-regex.md",
+      "words": 3493,
+      "subject": "Искусственный интеллект",
+      "notebooks": [
+        {
+          "path": "AI_bergant/01-regulyarnye-vyrazheniya.ipynb",
+          "absolute": false,
+          "exists": true
+        }
+      ],
+      "source_kind": "notebook-only",
+      "recordings": [],
+      "recording_raw": "нет, только ноутбук"
+    },
+    {
+      "text": "ai/lecture-02-derevya.md",
+      "words": 3040,
+      "subject": "Искусственный интеллект",
+      "notebooks": [
+        {
+          "path": "AI_bergant/02-derevya-resheniy.ipynb",
+          "absolute": false,
+          "exists": true
+        }
+      ],
+      "source_kind": "notebook-only",
+      "recordings": [],
+      "recording_raw": "нет, только ноутбук"
+    },
+    {
+      "text": "ai/lecture-03-svm-metriki.md",
+      "words": 3970,
+      "subject": "Искусственный интеллект",
+      "notebooks": [
+        {
+          "path": "AI_bergant/lection-3.ipynb",
+          "absolute": false,
+          "exists": true
+        }
+      ],
+      "source_kind": "recording",
+      "recordings": [
+        {
+          "file": "lection-2-AI.txt",
+          "exists": true,
+          "bytes": 81152,
+          "sha256": "41064c521d0cd660d34d63189266532a9e017f64aa827d8c86e01b885f7c68a1"
+        }
+      ],
+      "recording_raw": "lection-2-AI.txt"
+    },
+    {
+      "text": "ai/lecture-04-keras.md",
+      "words": 3398,
+      "subject": "Искусственный интеллект",
+      "notebooks": [
+        {
+          "path": "AI_bergant/lection-4.ipynb",
+          "absolute": false,
+          "exists": true
+        }
+      ],
+      "source_kind": "recording",
+      "recordings": [
+        {
+          "file": "Recording 2.txt",
+          "exists": true,
+          "bytes": 57377,
+          "sha256": "d44a10b35e3e5c8eb0cd38ea02b4d6f85a9e85d339822e3e6d2efad966dcae1a"
+        }
+      ],
+      "recording_raw": "Recording 2.txt"
+    },
+    {
+      "text": "ai/lecture-05-cnn.md",
+      "words": 3987,
+      "subject": "Искусственный интеллект",
+      "notebooks": [
+        {
+          "path": "AI_bergant/lection-5.ipynb",
+          "absolute": false,
+          "exists": true
+        }
+      ],
+      "source_kind": "recording",
+      "recordings": [
+        {
+          "file": "AI_leaction_5.txt",
+          "exists": true,
+          "bytes": 50228,
+          "sha256": "f134367131a5ddb4eb6e16bc36f278c2f897dd296cb78fe20f172cdab690236a"
+        }
+      ],
+      "recording_raw": "AI_leaction_5.txt"
+    },
+    {
+      "text": "ai/practice-03-derevya-pca.md",
+      "words": 3023,
+      "subject": "Искусственный интеллект",
+      "notebooks": [
+        {
+          "path": "AI_bergant/practice-3.ipynb",
+          "absolute": false,
+          "exists": true
+        }
+      ],
+      "source_kind": "notebook-only",
+      "recordings": [],
+      "recording_raw": "нет, только ноутбук"
+    },
+    {
+      "text": "ai/practice-04-ansambli.md",
+      "words": 3172,
+      "subject": "Искусственный интеллект",
+      "notebooks": [
+        {
+          "path": "AI_bergant/practie-4.ipynb",
+          "absolute": false,
+          "exists": true
+        }
+      ],
+      "source_kind": "recording",
+      "recordings": [
+        {
+          "file": "Practice-4-AI.txt",
+          "exists": true,
+          "bytes": 68488,
+          "sha256": "8d2737149c15145ae479a6f1d7032ea33d5cb2b4bb6cc2fdba6f71130d54cb1c"
+        }
+      ],
+      "recording_raw": "Practice-4-AI.txt"
+    },
+    {
+      "text": "ai/practice-05-neyroseti-mlp.md",
+      "words": 3260,
+      "subject": "Искусственный интеллект",
+      "notebooks": [
+        {
+          "path": "AI_bergant/practice-5.ipynb",
+          "absolute": false,
+          "exists": true
+        }
+      ],
+      "source_kind": "recording",
+      "recordings": [
+        {
+          "file": "AI_bergard_5practice.txt",
+          "exists": true,
+          "bytes": 76515,
+          "sha256": "ff2528da223005b885e5f1ec58460ca0e67df26c8b0bfb95b159fd8b0b74ae77"
+        }
+      ],
+      "recording_raw": "AI_bergard_5practice.txt"
+    },
+    {
+      "text": "ai/practice-06-torch-optimizatory-tekst.md",
+      "words": 3970,
+      "subject": "Искусственный интеллект",
+      "notebooks": [
+        {
+          "path": "AI_bergant/practice-6.ipynb",
+          "absolute": false,
+          "exists": true
+        }
+      ],
+      "source_kind": "recording",
+      "recordings": [
+        {
+          "file": "AI_bergart_practice_6.txt",
+          "exists": true,
+          "bytes": 80054,
+          "sha256": "b2ea953921f6a632f0d30e4c43b843b4bc49189117310623c4336eeb23089177"
+        },
+        {
+          "file": "AI_practice-6-prodolshenie.txt",
+          "exists": true,
+          "bytes": 53735,
+          "sha256": "980df9971c772114d97ebb0702ce78387f0ad2716d97029db9034732690ffa9c"
+        }
+      ],
+      "recording_raw": "AI_bergart_practice_6.txt; AI_practice-6-prodolshenie.txt"
+    },
+    {
+      "text": "ai/practice-07-word2vec.md",
+      "words": 3617,
+      "subject": "Искусственный интеллект",
+      "notebooks": [
+        {
+          "path": "AI_bergant/practice-7.ipynb",
+          "absolute": false,
+          "exists": true
+        }
+      ],
+      "source_kind": "recording",
+      "recordings": [
+        {
+          "file": "AI-practice-7.txt",
+          "exists": true,
+          "bytes": 56020,
+          "sha256": "13b6c6c044715871e304c1ba0b215a50ce0e2442aa1d9423c23653a68dc2d255"
+        }
+      ],
+      "recording_raw": "AI-practice-7.txt"
+    },
+    {
+      "text": "ai/practice-08-cnn-pos.md",
+      "words": 3459,
+      "subject": "Искусственный интеллект",
+      "notebooks": [
+        {
+          "path": "AI_bergant/practice-8.ipynb",
+          "absolute": false,
+          "exists": true
+        }
+      ],
+      "source_kind": "recording",
+      "recordings": [
+        {
+          "file": "AI_practice_8.txt",
+          "exists": true,
+          "bytes": 71624,
+          "sha256": "7be83be5e71a0f54cf70ef7249f3d1368f233d585c6fa1ed2977bce75f86a163"
+        },
+        {
+          "file": "AI_practice_8_prodolzenie.txt",
+          "exists": true,
+          "bytes": 54380,
+          "sha256": "c3621fb520fa2c5581ea3ebbf131daa1a8cbe188f1ef1d8cf54332a5add3e9a5"
+        }
+      ],
+      "recording_raw": "AI_practice_8.txt + AI_practice_8_prodolzenie.txt"
+    },
+    {
+      "text": "ai/practice-10-ner-pos.md",
+      "words": 2754,
+      "subject": "Искусственный интеллект",
+      "notebooks": [
+        {
+          "path": "AI_bergant/practice-10.ipynb",
+          "absolute": false,
+          "exists": true
+        }
+      ],
+      "source_kind": "recording",
+      "recordings": [
+        {
+          "file": "ИИ - practice-10.txt",
+          "exists": true,
+          "bytes": 48105,
+          "sha256": "6f14e7cc8573bf2709750aff72cfd220579897e276dd2a801495424de4fb52f5"
+        }
+      ],
+      "recording_raw": "ИИ - practice-10.txt"
+    },
+    {
+      "text": "ai/practice-12-gan.md",
+      "words": 2790,
+      "subject": "Искусственный интеллект",
+      "notebooks": [
+        {
+          "path": "AI_bergant/practice-12.ipynb",
+          "absolute": false,
+          "exists": true
+        }
+      ],
+      "source_kind": "recording",
+      "recordings": [
+        {
+          "file": "AI_practice_12.txt",
+          "exists": true,
+          "bytes": 63662,
+          "sha256": "4f2f5901b5ae651ded8e4f7f723a65fb179f88cabfdbe88daf9fc9dd1c025acf"
+        },
+        {
+          "file": "data_analityc_practice_14.txt",
+          "exists": true,
+          "bytes": 59361,
+          "sha256": "b57dcca8da93080568d8a85f0cbef04deedf8d4a95a322dcaf32a0e5173a1c7f"
+        }
+      ],
+      "recording_raw": "AI_practice_12.txt + data_analityc_practice_14.txt"
+    },
+    {
+      "text": "ai/practice-12-rnn.md",
+      "words": 3431,
+      "subject": "Искусственный интеллект",
+      "notebooks": [
+        {
+          "path": "AI_bergant/12_предсказание_следующего_символа.ipynb",
+          "absolute": false,
+          "exists": true
+        }
+      ],
+      "source_kind": "notebook-only",
+      "recordings": [],
+      "recording_raw": "нет, только ноутбук"
+    },
+    {
+      "text": "ai/practice-13-ner-spacy.md",
+      "words": 3498,
+      "subject": "Искусственный интеллект",
+      "notebooks": [
+        {
+          "path": "AI_bergant/13_ner.ipynb",
+          "absolute": false,
+          "exists": true
+        },
+        {
+          "path": "AI_bergant/14_spacy.ipynb",
+          "absolute": false,
+          "exists": true
+        }
+      ],
+      "source_kind": "notebook-only",
+      "recordings": [],
+      "recording_raw": "нет, только ноутбук"
+    },
+    {
+      "text": "da/lecture-01-osnovy-statistiki.md",
+      "words": 3495,
+      "subject": "Анализ данных",
+      "notebooks": [
+        {
+          "path": "Data_analytic/01-osnovy-analiza-i-statistika.ipynb",
+          "absolute": true,
+          "exists": true
+        }
+      ],
+      "source_kind": "notebook-only",
+      "recordings": [],
+      "recording_raw": "нет, только ноутбук"
+    },
+    {
+      "text": "da/lecture-01-sravnenie-velichin.md",
+      "words": 3326,
+      "subject": "Анализ данных",
+      "notebooks": [
+        {
+          "path": "Data_analytic/lection-1.ipynb",
+          "absolute": true,
+          "exists": true
+        }
+      ],
+      "source_kind": "notebook-only",
+      "recordings": [],
+      "recording_raw": "нет, только ноутбук"
+    },
+    {
+      "text": "da/lecture-02-cpt-gipotezy.md",
+      "words": 2874,
+      "subject": "Анализ данных",
+      "notebooks": [
+        {
+          "path": "Data_analytic/02-cpt-kvantili-i-gipotezy.ipynb",
+          "absolute": true,
+          "exists": true
+        }
+      ],
+      "source_kind": "notebook-only",
+      "recordings": [],
+      "recording_raw": "нет, только ноутбук"
+    },
+    {
+      "text": "da/lecture-02-snizhenie-razmernosti.md",
+      "words": 3183,
+      "subject": "Анализ данных",
+      "notebooks": [
+        {
+          "path": "Data_analytic/lection-2.ipynb",
+          "absolute": true,
+          "exists": true
+        }
+      ],
+      "source_kind": "recording",
+      "recordings": [
+        {
+          "file": "data_analytic-3-lecction.txt",
+          "exists": true,
+          "bytes": 59610,
+          "sha256": "a869d256a001fbee0656c677789dc47c9e9861f1f64c1a80f755e1f2e778c126"
+        }
+      ],
+      "recording_raw": "data_analytic-3-lecction.txt"
+    },
+    {
+      "text": "da/lecture-04-signaly-veyvlety.md",
+      "words": 3915,
+      "subject": "Анализ данных",
+      "notebooks": [
+        {
+          "path": "Data_analytic/lection-4.ipynb",
+          "absolute": false,
+          "exists": true
+        }
+      ],
+      "source_kind": "recording",
+      "recordings": [
+        {
+          "file": "data_analytic_4_lection.txt",
+          "exists": true,
+          "bytes": 47417,
+          "sha256": "dff8e4c445cd9afed590e2b9cfd585cb11cffd295596c7cd8dc56922c2b9b620"
+        }
+      ],
+      "recording_raw": "data_analytic_4_lection.txt"
+    },
+    {
+      "text": "da/lecture-05-spektralnyy-analiz.md",
+      "words": 3627,
+      "subject": "Анализ данных",
+      "notebooks": [
+        {
+          "path": "Data_analytic/lection-5.ipynb",
+          "absolute": false,
+          "exists": true
+        }
+      ],
+      "source_kind": "recording",
+      "recordings": [
+        {
+          "file": "lection_data_analytic_5.txt",
+          "exists": true,
+          "bytes": 53509,
+          "sha256": "f145265a63433752cecdb493bf1ffdd45b06211b2ebff1a0956297104a86b2ad"
+        }
+      ],
+      "recording_raw": "lection_data_analytic_5.txt"
+    },
+    {
+      "text": "da/lecture-06-eda-i-dannye.md",
+      "words": 3156,
+      "subject": "Анализ данных",
+      "notebooks": [
+        {
+          "path": "Data_analytic/lection-6.ipynb",
+          "absolute": true,
+          "exists": true
+        }
+      ],
+      "source_kind": "recording",
+      "recordings": [
+        {
+          "file": "data_analytic_lection_6.txt",
+          "exists": true,
+          "bytes": 41997,
+          "sha256": "b6cc5cbe60b254b0ae0f45dc0a9596580059a2f208ba0cd64760f9f7048c3d95"
+        }
+      ],
+      "recording_raw": "data_analytic_lection_6.txt"
+    },
+    {
+      "text": "da/practice-03-gipotezy.md",
+      "words": 3471,
+      "subject": "Анализ данных",
+      "notebooks": [
+        {
+          "path": "Data_analytic/practice-3.ipynb",
+          "absolute": true,
+          "exists": true
+        }
+      ],
+      "source_kind": "notebook-only",
+      "recordings": [],
+      "recording_raw": "нет, только ноутбук"
+    },
+    {
+      "text": "da/practice-04-gipotezy-proporcii.md",
+      "words": 3993,
+      "subject": "Анализ данных",
+      "notebooks": [
+        {
+          "path": "Data_analytic/Practice-4.ipynb",
+          "absolute": true,
+          "exists": true
+        }
+      ],
+      "source_kind": "recording",
+      "recordings": [
+        {
+          "file": "data_analytic_4practice.txt",
+          "exists": true,
+          "bytes": 76229,
+          "sha256": "69d41c2fd84c25d35cbbec482192ce1fb4e10f8495a04c20032c3d3eb0aa6f2c"
+        }
+      ],
+      "recording_raw": "data_analytic_4practice.txt"
+    },
+    {
+      "text": "da/practice-05-klasterizaciya.md",
+      "words": 3631,
+      "subject": "Анализ данных",
+      "notebooks": [
+        {
+          "path": "Data_analytic/practice-5.ipynb",
+          "absolute": true,
+          "exists": true
+        }
+      ],
+      "source_kind": "recording",
+      "recordings": [
+        {
+          "file": "Data_analytic_5pracite.txt",
+          "exists": true,
+          "bytes": 59940,
+          "sha256": "0e656ce79b4bfe1e027ba1981e1b6c731c115ec95aa45c8e9b5067f1ef77973a"
+        }
+      ],
+      "recording_raw": "Data_analytic_5pracite.txt"
+    },
+    {
+      "text": "da/practice-06-regressiya.md",
+      "words": 3428,
+      "subject": "Анализ данных",
+      "notebooks": [
+        {
+          "path": "Data_analytic/practice-6.ipynb",
+          "absolute": false,
+          "exists": true
+        }
+      ],
+      "source_kind": "recording",
+      "recordings": [
+        {
+          "file": "practice-6-Dara_analytic.txt",
+          "exists": true,
+          "bytes": 52514,
+          "sha256": "cd4b38779ef2d01d7ab2669d10303b0314ee6151e38d3388f7581c8f918487e8"
+        }
+      ],
+      "recording_raw": "practice-6-Dara_analytic.txt"
+    },
+    {
+      "text": "da/practice-07-skolzyashchee-srednee.md",
+      "words": 3744,
+      "subject": "Анализ данных",
+      "notebooks": [
+        {
+          "path": "Data_analytic/practice-7.ipynb",
+          "absolute": true,
+          "exists": true
+        }
+      ],
+      "source_kind": "recording",
+      "recordings": [
+        {
+          "file": "Data_analityc_7practice.txt",
+          "exists": true,
+          "bytes": 46611,
+          "sha256": "300b9ea5434863c6ebf061f642fbac65a6d928ca0836c738e76380945297a259"
+        }
+      ],
+      "recording_raw": "Data_analityc_7practice.txt"
+    },
+    {
+      "text": "da/practice-08-fft-periodogramma.md",
+      "words": 3461,
+      "subject": "Анализ данных",
+      "notebooks": [
+        {
+          "path": "Data_analytic/practice-8.ipynb",
+          "absolute": false,
+          "exists": true
+        }
+      ],
+      "source_kind": "recording",
+      "recordings": [
+        {
+          "file": "data_analytic_practice_8.txt",
+          "exists": true,
+          "bytes": 52866,
+          "sha256": "352f2f807df61b6bc08c263c80c47977a177918a5c42a380d620a973f4a4d309"
+        }
+      ],
+      "recording_raw": "data_analytic_practice_8.txt"
+    },
+    {
+      "text": "da/practice-09-acf-sezonnost.md",
+      "words": 3998,
+      "subject": "Анализ данных",
+      "notebooks": [
+        {
+          "path": "Data_analytic/practice-9.ipynb",
+          "absolute": false,
+          "exists": true
+        }
+      ],
+      "source_kind": "recording",
+      "recordings": [
+        {
+          "file": "data_analytic_practie-9.txt",
+          "exists": true,
+          "bytes": 37018,
+          "sha256": "f1c9fb84b20840b473fc6945275d1a03309516b52f15a8b4953a25d4d67f4768"
+        }
+      ],
+      "recording_raw": "data_analytic_practie-9.txt"
+    },
+    {
+      "text": "da/practice-10-sarima-prognoz.md",
+      "words": 3213,
+      "subject": "Анализ данных",
+      "notebooks": [
+        {
+          "path": "Data_analytic/practice-10.ipynb",
+          "absolute": true,
+          "exists": true
+        }
+      ],
+      "source_kind": "recording",
+      "recordings": [
+        {
+          "file": "data_analytic_10_practice.txt",
+          "exists": true,
+          "bytes": 48598,
+          "sha256": "b99d670ccd86e308136d992f51580d5aa09c1e57536e0e3ebbad01bd99d5270e"
+        }
+      ],
+      "recording_raw": "data_analytic_10_practice.txt"
+    },
+    {
+      "text": "da/practice-11-avtokoder.md",
+      "words": 3550,
+      "subject": "Анализ данных",
+      "notebooks": [
+        {
+          "path": "Data_analytic/practice-11.ipynb",
+          "absolute": true,
+          "exists": true
+        }
+      ],
+      "source_kind": "recording",
+      "recordings": [
+        {
+          "file": "data_analytic_practice_10.txt",
+          "exists": true,
+          "bytes": 47987,
+          "sha256": "4afa304c61b034dda763370d1ac3634b10a599d0740394dd70f02120b7841b97"
+        }
+      ],
+      "recording_raw": "data_analytic_practice_10.txt"
+    },
+    {
+      "text": "da/practice-12-avtokoder-shum.md",
+      "words": 1103,
+      "subject": "Анализ данных",
+      "notebooks": [
+        {
+          "path": "Data_analytic/practice-12.ipynb",
+          "absolute": false,
+          "exists": true
+        }
+      ],
+      "source_kind": "notebook-only",
+      "recordings": [],
+      "recording_raw": "нет, только ноутбук"
+    },
+    {
+      "text": "da/practice-13-anomalii.md",
+      "words": 3994,
+      "subject": "Анализ данных",
+      "notebooks": [
+        {
+          "path": "Data_analytic/practice-13.ipynb",
+          "absolute": true,
+          "exists": true
+        }
+      ],
+      "source_kind": "recording",
+      "recordings": [
+        {
+          "file": "data_analytic_practice_13.txt",
+          "exists": true,
+          "bytes": 47853,
+          "sha256": "746a83c5232b0f60bf8e465ee7b1745667933726a6e996172eaeafca382e67de"
+        }
+      ],
+      "recording_raw": "data_analytic_practice_13.txt"
+    },
+    {
+      "text": "da/practice-14-doli-hr.md",
+      "words": 1036,
+      "subject": "Анализ данных",
+      "notebooks": [
+        {
+          "path": "Data_analytic/practice-14.ipynb",
+          "absolute": false,
+          "exists": true
+        }
+      ],
+      "source_kind": "notebook-only",
+      "recordings": [],
+      "recording_raw": "нет, только ноутбук"
+    }
+  ]
+}

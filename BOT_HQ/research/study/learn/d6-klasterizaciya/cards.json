@@ -1,0 +1,58 @@
+{
+  "module": "D6",
+  "title": "Кластеризация",
+  "source_notebooks": [
+    "Data_analytic/practice-5.ipynb",
+    "Data_analytic/homework/clustering.ipynb"
+  ],
+  "cards": [
+    {
+      "id": "d6-card-1",
+      "type": "original",
+      "title": "Оригинал: KMeans в его домашке",
+      "code": "Z = (X - X.mean(axis=0)) / X.std(axis=0)\nfor k in range(2, 7):\n    lab = KMeans(k, n_init=5, random_state=0).fit_predict(Z)\n    variants.append((\"kmeans\", k, lab, None, None))",
+      "question": "Объясни построчно: что делает каждая из трёх строк и зачем в KMeans три аргумента.",
+      "hint": "Начни с того, в каких единицах измерены колонки до первой строки.",
+      "expected": [
+        "z-score: вычитание среднего и деление на std по каждой колонке — приведение Freq и Range к одной шкале",
+        "перебор k от 2 до 6 — выбор числа кластеров",
+        "n_init — число перезапусков с разными стартами, берётся лучший по инерции",
+        "random_state — воспроизводимость, иначе числа плавают",
+        "fit_predict возвращает метку для каждой точки, а не модель"
+      ],
+      "source": "Data_analytic/homework/clustering.ipynb, cell 2"
+    },
+    {
+      "id": "d6-card-2",
+      "type": "renamed",
+      "title": "Другие имена: тот же смысл",
+      "code": "pts = load(path)\nscaled = (pts - pts.mean(axis=0)) / pts.std(axis=0)\nkeep = tags != -1\nif keep.sum() < 5 or len(set(tags[keep])) < 2:\n    continue\nquality = silhouette_score(scaled[keep], tags[keep])",
+      "question": "Что это за алгоритм и что здесь проверяют два условия в if? Назови, чему соответствуют keep и quality в твоём коде.",
+      "hint": "Метка -1 — это не кластер. Что будет, если её оставить в расчёте?",
+      "expected": [
+        "это фрагмент перебора вариантов кластеризации с оценкой silhouette",
+        "tags — метки кластеров, keep — маска «не шум» (DBSCAN помечает шум как -1)",
+        "первое условие — слишком мало точек, метрика бессмысленна",
+        "второе — после отсева остался один кластер, silhouette не определён",
+        "quality = silhouette_score на очищенных данных"
+      ],
+      "source": "Data_analytic/homework/clustering.ipynb, cell 2 (имена заменены)"
+    },
+    {
+      "id": "d6-card-3",
+      "type": "broken",
+      "title": "Сломанный вариант: метрика врёт",
+      "code": "lab = DBSCAN(eps=0.5, min_samples=5).fit_predict(Z)\ns = silhouette_score(Z, lab)\nif s > best_s:\n    best_s = s\n    best_name = f\"dbscan={eps}\"\n    best_lab = lab",
+      "question": "Этот код запускается без ошибки. Почему его результат нельзя сравнивать с остальными вариантами? Найди строку и предложи правку.",
+      "hint": "Посмотри, какие значения принимает lab и что silhouette делает с меткой -1.",
+      "expected": [
+        "шум DBSCAN (-1) попадает в метрику как отдельный «кластер»",
+        "a и b считаются по расстояниям до шума — silhouette искажается, обычно вниз или вверх непредсказуемо",
+        "правка: маска lab != -1 и проверка, что кластеров после отсева >= 2",
+        "дополнительно: eps в f-строке — переменная цикла, в этом фрагменте она не определена (NameError либо чужое значение)"
+      ],
+      "source": "собрано из Data_analytic/homework/clustering.ipynb, cell 2, с внесённой ошибкой"
+    }
+  ],
+  "reveal": "after_attempt"
+}

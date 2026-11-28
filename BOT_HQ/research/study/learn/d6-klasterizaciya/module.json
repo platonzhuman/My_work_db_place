@@ -1,0 +1,52 @@
+{
+  "id": "d6-klasterizaciya",
+  "subject": "Анализ данных",
+  "title": "Кластеризация",
+  "cycle": 1,
+  "minutes": 25,
+  "goal": "Объяснить случайную ячейку кластеризации из своей домашки: KMeans, нормировка, выбор k, silhouette, шум DBSCAN.",
+  "lessons": [
+    {
+      "file": "01-klaster-ne-klass.md",
+      "title": "Кластер не равен классу",
+      "skill": "прочитать и объяснить KMeans + нормировку",
+      "minutes": 12,
+      "words": 640
+    },
+    {
+      "file": "02-skolko-klasterov.md",
+      "title": "Сколько кластеров: silhouette и шум",
+      "skill": "объяснить silhouette, отсев шума и выбор победителя",
+      "minutes": 13,
+      "words": 569
+    }
+  ],
+  "cards": "cards.json",
+  "cards_reveal": "after_attempt",
+  "oral_questions": [
+    "Что делает n_init и почему без random_state метки и silhouette плавают?",
+    "Почему инерция не годится как критерий выбора k?",
+    "Что будет, если посчитать silhouette по всем точкам вместе с шумом -1?"
+  ],
+  "task": {
+    "type": "допиши/почини",
+    "text": "1) Вернуть центроиды в исходных единицах и сверить с обычным средним точек кластера. 2) При равном silhouette предпочитать меньшее число кластеров. 3) Объяснить на своём прогоне, почему eps=0.3 режет точки, а 0.5 — нет.",
+    "solution_included": false
+  },
+  "repetition": [
+    1,
+    3,
+    7,
+    14,
+    30
+  ],
+  "sources": [
+    "Data_analytic/practice-5.ipynb",
+    "Data_analytic/homework/clustering.ipynb",
+    "Data_analytic/homework/newsgroups.ipynb",
+    "Learning/docs/notes/da/practice-05-klasterizaciya.md"
+  ],
+  "rule": "если конспект расходится с ноутбуком — верим ноутбуку",
+  "status": "rev2 after QA",
+  "requires": "QA notes_reviewer: источник, <=800 слов на урок, один навык, 3 вопроса, задача без готового ответа"
+}

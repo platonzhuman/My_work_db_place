@@ -1,0 +1,364 @@
+{
+  "generated": "2026-11-26",
+  "purpose": "Первые 15 дек Cursor-спринта до 28.11 (слияние школьного плана и списка cpp_3d)",
+  "decks": [
+    {
+      "order": 1,
+      "rel": "base/1/vlozhennye-tsikly",
+      "title": "Вложенные циклы, break и continue",
+      "program": "base",
+      "level": "1",
+      "slides": 17,
+      "sev": "ok",
+      "score": 12,
+      "flags": [],
+      "note": "pilot: уже переделан локально; сверить с прод, 390/1440, 150 баллов",
+      "format": "45-мин практикум (одна дека); 1.5 ч = две соседние",
+      "acceptance": [
+        "0 overflow 1280x720 и 390/1440",
+        "нет ответов",
+        "нет повторов задания",
+        "задания: что/чем/как проверить/что сдать",
+        "id/checkpoints/points/маршруты сохранены",
+        "отчёт reports/cursor/<rel>.md"
+      ]
+    },
+    {
+      "order": 2,
+      "rel": "web/1/dinamicheskiy-rendering",
+      "title": "Работа с формами и динамический рендеринг",
+      "program": "web",
+      "level": "1",
+      "slides": 27,
+      "sev": "ok",
+      "score": 12,
+      "flags": [],
+      "note": "answer leak: в деке код обеих задач домашки; убрать готовые решения, оставить приём/намёк",
+      "format": "45-мин практикум (одна дека); 1.5 ч = две соседние",
+      "acceptance": [
+        "0 overflow 1280x720 и 390/1440",
+        "нет ответов",
+        "нет повторов задания",
+        "задания: что/чем/как проверить/что сдать",
+        "id/checkpoints/points/маршруты сохранены",
+        "отчёт reports/cursor/<rel>.md"
+      ]
+    },
+    {
+      "order": 3,
+      "rel": "web/1/klassy-v-typescript",
+      "title": "Enum и классы в TypeScript",
+      "program": "web",
+      "level": "1",
+      "slides": 32,
+      "sev": "critical",
+      "score": 7,
+      "flags": [
+        "dense_slides:4",
+        "huge_code:6 max=51",
+        "placeholders:7"
+      ],
+      "note": "critical: 4 плотных, 6 code до 51 строки; разбить код",
+      "format": "45-мин практикум (одна дека); 1.5 ч = две соседние",
+      "acceptance": [
+        "0 overflow 1280x720 и 390/1440",
+        "нет ответов",
+        "нет повторов задания",
+        "задания: что/чем/как проверить/что сдать",
+        "id/checkpoints/points/маршруты сохранены",
+        "отчёт reports/cursor/<rel>.md"
+      ]
+    },
+    {
+      "order": 4,
+      "rel": "web/1/utilitarnye-tipy",
+      "title": "Утилитарные типы и type guards",
+      "program": "web",
+      "level": "1",
+      "slides": 33,
+      "sev": "critical",
+      "score": 8,
+      "flags": [
+        "dense_slides:6",
+        "huge_code:9 max=35"
+      ],
+      "note": "critical: 6 плотных, 9 code до 35 строк; схема вместо полотна",
+      "format": "45-мин практикум (одна дека); 1.5 ч = две соседние",
+      "acceptance": [
+        "0 overflow 1280x720 и 390/1440",
+        "нет ответов",
+        "нет повторов задания",
+        "задания: что/чем/как проверить/что сдать",
+        "id/checkpoints/points/маршруты сохранены",
+        "отчёт reports/cursor/<rel>.md"
+      ]
+    },
+    {
+      "order": 5,
+      "rel": "base/1/odnostranichnyy-sayt",
+      "title": "Создание одностраничного сайта",
+      "program": "base",
+      "level": "1",
+      "slides": 16,
+      "sev": "critical",
+      "score": 8,
+      "flags": [
+        "dense_slides:5",
+        "huge_code:5 max=200"
+      ],
+      "note": "critical: до 200 строк кода, 5 плотных; разбить на шаги",
+      "format": "45-мин практикум (одна дека); 1.5 ч = две соседние",
+      "acceptance": [
+        "0 overflow 1280x720 и 390/1440",
+        "нет ответов",
+        "нет повторов задания",
+        "задания: что/чем/как проверить/что сдать",
+        "id/checkpoints/points/маршруты сохранены",
+        "отчёт reports/cursor/<rel>.md"
+      ]
+    },
+    {
+      "order": 6,
+      "rel": "base/1/animations-i-keyframes",
+      "title": "CSS Animations и @keyframes",
+      "program": "base",
+      "level": "1",
+      "slides": 25,
+      "sev": "critical",
+      "score": 9,
+      "flags": [
+        "huge_code:6 max=117"
+      ],
+      "note": "critical: до 117 строк, 6 code; 2–3 ключевых кадра",
+      "format": "45-мин практикум (одна дека); 1.5 ч = две соседние",
+      "acceptance": [
+        "0 overflow 1280x720 и 390/1440",
+        "нет ответов",
+        "нет повторов задания",
+        "задания: что/чем/как проверить/что сдать",
+        "id/checkpoints/points/маршруты сохранены",
+        "отчёт reports/cursor/<rel>.md"
+      ]
+    },
+    {
+      "order": 7,
+      "rel": "game/1/dorabotka-proekta",
+      "title": "Полировка и доработка",
+      "program": "game",
+      "level": "1",
+      "slides": 36,
+      "sev": "critical",
+      "score": 6,
+      "flags": [
+        "dense_slides:12",
+        "huge_code:18 max=242",
+        "long:36"
+      ],
+      "note": "top-1: до 242 строк, 18 code, 12 плотных; разрезать на 3–4 слайда",
+      "format": "45-мин практикум (одна дека); 1.5 ч = две соседние",
+      "acceptance": [
+        "0 overflow 1280x720 и 390/1440",
+        "нет ответов",
+        "нет повторов задания",
+        "задания: что/чем/как проверить/что сдать",
+        "id/checkpoints/points/маршруты сохранены",
+        "отчёт reports/cursor/<rel>.md"
+      ]
+    },
+    {
+      "order": 8,
+      "rel": "game/1/tile-based-karty",
+      "title": "Tile-based карты и редакторы",
+      "program": "game",
+      "level": "1",
+      "slides": 22,
+      "sev": "critical",
+      "score": 6,
+      "flags": [
+        "dense_slides:8",
+        "huge_code:8 max=194"
+      ],
+      "note": "top-2: до 194 строк, 8 code; схема карты + один фрагмент",
+      "format": "45-мин практикум (одна дека); 1.5 ч = две соседние",
+      "acceptance": [
+        "0 overflow 1280x720 и 390/1440",
+        "нет ответов",
+        "нет повторов задания",
+        "задания: что/чем/как проверить/что сдать",
+        "id/checkpoints/points/маршруты сохранены",
+        "отчёт reports/cursor/<rel>.md"
+      ]
+    },
+    {
+      "order": 9,
+      "rel": "game/2/polimorfizm",
+      "title": "Полиморфизм в C++",
+      "program": "game",
+      "level": "2",
+      "slides": 23,
+      "sev": "critical",
+      "score": 6,
+      "flags": [
+        "dense_slides:9",
+        "huge_code:10 max=54"
+      ],
+      "note": "critical: 10 code, 9 плотных; один пример на понятие",
+      "format": "45-мин практикум (одна дека); 1.5 ч = две соседние",
+      "acceptance": [
+        "0 overflow 1280x720 и 390/1440",
+        "нет ответов",
+        "нет повторов задания",
+        "задания: что/чем/как проверить/что сдать",
+        "id/checkpoints/points/маршруты сохранены",
+        "отчёт reports/cursor/<rel>.md"
+      ]
+    },
+    {
+      "order": 10,
+      "rel": "game/2/inkapsulyatsiya",
+      "title": "Инкапсуляция в C++",
+      "program": "game",
+      "level": "2",
+      "slides": 23,
+      "sev": "critical",
+      "score": 6,
+      "flags": [
+        "dense_slides:8",
+        "huge_code:10 max=48"
+      ],
+      "note": "critical: 10 code, 8 плотных; схема доступа + короткий пример",
+      "format": "45-мин практикум (одна дека); 1.5 ч = две соседние",
+      "acceptance": [
+        "0 overflow 1280x720 и 390/1440",
+        "нет ответов",
+        "нет повторов задания",
+        "задания: что/чем/как проверить/что сдать",
+        "id/checkpoints/points/маршруты сохранены",
+        "отчёт reports/cursor/<rel>.md"
+      ]
+    },
+    {
+      "order": 11,
+      "rel": "game/2/nasledovanie",
+      "title": "Наследование в C++",
+      "program": "game",
+      "level": "2",
+      "slides": 23,
+      "sev": "critical",
+      "score": 6,
+      "flags": [
+        "dense_slides:10",
+        "huge_code:10 max=43"
+      ],
+      "note": "critical: 10 плотных, 10 code; иерархия классов",
+      "format": "45-мин практикум (одна дека); 1.5 ч = две соседние",
+      "acceptance": [
+        "0 overflow 1280x720 и 390/1440",
+        "нет ответов",
+        "нет повторов задания",
+        "задания: что/чем/как проверить/что сдать",
+        "id/checkpoints/points/маршруты сохранены",
+        "отчёт reports/cursor/<rel>.md"
+      ]
+    },
+    {
+      "order": 12,
+      "rel": "advanced/all/patterny-pereispolzovaniya",
+      "title": "Compound Components и паттерны переиспользования",
+      "program": "advanced",
+      "level": "all",
+      "slides": 37,
+      "sev": "critical",
+      "score": 6,
+      "flags": [
+        "dense_slides:8",
+        "huge_code:9 max=52",
+        "long:37"
+      ],
+      "note": "top-5: 37 слайдов, 9 code; один паттерн на слайд",
+      "format": "45-мин практикум (одна дека); 1.5 ч = две соседние",
+      "acceptance": [
+        "0 overflow 1280x720 и 390/1440",
+        "нет ответов",
+        "нет повторов задания",
+        "задания: что/чем/как проверить/что сдать",
+        "id/checkpoints/points/маршруты сохранены",
+        "отчёт reports/cursor/<rel>.md"
+      ]
+    },
+    {
+      "order": 13,
+      "rel": "advanced/all/dinamicheskie-marshruty",
+      "title": "Динамические маршруты — useParams, useNavigate и вложенные роуты",
+      "program": "advanced",
+      "level": "all",
+      "slides": 37,
+      "sev": "critical",
+      "score": 6,
+      "flags": [
+        "dense_slides:8",
+        "huge_code:10 max=42",
+        "long:37"
+      ],
+      "note": "top-10: 37 слайдов, 10 code; маршрут как схема",
+      "format": "45-мин практикум (одна дека); 1.5 ч = две соседние",
+      "acceptance": [
+        "0 overflow 1280x720 и 390/1440",
+        "нет ответов",
+        "нет повторов задания",
+        "задания: что/чем/как проверить/что сдать",
+        "id/checkpoints/points/маршруты сохранены",
+        "отчёт reports/cursor/<rel>.md"
+      ]
+    },
+    {
+      "order": 14,
+      "rel": "prep/1/zanyatie-15-assotsiativnye-tablitsy-slovari",
+      "title": "Ассоциативные таблицы (словари)",
+      "program": "prep",
+      "level": "1",
+      "slides": 23,
+      "sev": "critical",
+      "score": 8,
+      "flags": [
+        "dense_slides:4",
+        "huge_code:4 max=49"
+      ],
+      "note": "prep critical: 4 плотных, 4 code; один словарь на пример",
+      "format": "45-мин практикум (одна дека); 1.5 ч = две соседние",
+      "acceptance": [
+        "0 overflow 1280x720 и 390/1440",
+        "нет ответов",
+        "нет повторов задания",
+        "задания: что/чем/как проверить/что сдать",
+        "id/checkpoints/points/маршруты сохранены",
+        "отчёт reports/cursor/<rel>.md"
+      ]
+    },
+    {
+      "order": 15,
+      "rel": "prep/2/tables",
+      "title": "Таблицы (массивы)",
+      "program": "prep",
+      "level": "2",
+      "slides": 40,
+      "sev": "critical",
+      "score": 8,
+      "flags": [
+        "dense_slides:3",
+        "huge_code:3 max=37",
+        "long:40"
+      ],
+      "note": "prep critical: 3 плотных, 3 code; таблица как визуал",
+      "format": "45-мин практикум (одна дека); 1.5 ч = две соседние",
+      "acceptance": [
+        "0 overflow 1280x720 и 390/1440",
+        "нет ответов",
+        "нет повторов задания",
+        "задания: что/чем/как проверить/что сдать",
+        "id/checkpoints/points/маршруты сохранены",
+        "отчёт reports/cursor/<rel>.md"
+      ]
+    }
+  ]
+}
