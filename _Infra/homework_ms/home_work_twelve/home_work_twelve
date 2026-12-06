@@ -1,6 +1,6 @@
 do $$
 begin
-	-- факты по продажам
+	-- факты по продажам с агрегацией по месяцу
 	begin
 		create sequence if not exists public.seq_fact_sales;
 		create table if not exists fact_sales
@@ -14,10 +14,9 @@ begin
 			range_id bigint not null,
 			category_id bigint not null,
 			personnel_id bigint,
-			ticket_number text not null,
-			ticket_date timestamp not null,
+			-- количество чеков
+			tickets integer not null,
 			quantity numeric(14,3) not null,
-			price numeric(14,2) not null,
 			amount numeric(14,2) not null,
 			date_add timestamp not null default now()
 		);
@@ -50,14 +49,12 @@ begin
 			personnel_id bigint not null,
 			job_id bigint,
 
-			-- начало и окончание смены
-			start_date timestamp not null,
-			stop_date timestamp,
+			-- месячный итог по часам и сменам
 			auto_hours numeric(10,2),
-			
 			-- для ручной корректировки
 			vruchnue_corr_hours numeric(10,2),
-			card_id text,
+			-- количество смен
+			smenu integer not null,
 			date_add timestamp not null default now()
 		);
 	end;
